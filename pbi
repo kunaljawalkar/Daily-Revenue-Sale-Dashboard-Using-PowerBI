@@ -1,2 +1,2 @@
-*.dax linguist-detectable=true
+*.pbix linguist-detectable=true
 *.pq linguist-detectable=true
